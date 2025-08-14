@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>For Love</title>
+
+    <!-- CSS e Fonts -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Quicksand:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+
+<body>
+    <header>
+        <h1 id="titulo">FOR LOVE</h1>
+        <nav class="Menu">
+            <a href="#home">Home</a>
+            <a href="#fotos">Fotos</a>
+            <a href="#cartas">Carta</a>
+            <a href="#musicas">Músicas</a>
+        </nav>
+    </header>
+
+    <main>
+        <a href="#" class="topo"><i class="fas fa-arrow-up"></i></a>
+
+        <section id="home" class="website">
+            <h2>Welcome to my website for you</h2>
+            <p><strong> Um compilado de todo meu amor por você!</strong></p>
+
+
+
+        </section>
+
+        <!-- CALENDÁRIO -->
+        <section class="calendario-wrapper">
+            <button class="toggle-btn" onclick="toggleCalendario()">Onde tudo começou 💗 </button>
+
+            <div id="calendario" class="calendario escondido">
+                <h2>Nosso dia</h2>
+                <p>✨ 15 de Novembro ✨</p>
+                <div class="mes">
+                    <h3>Novembro 2024</h3>
+                    <div class="dias-semana">
+                        <span>D</span><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span>
+                    </div>
+                    <div class="dias">
+                        <span></span><span></span><span></span><span></span><span>1</span><span>2</span><span>3</span>
+                        <span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                        <span>11</span><span>12</span><span>13</span><span>14</span>
+                        <button id="dia15" class="especial">💗 </button>
+                        <span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span>
+                        <span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SLIDESHOW -->
+            <section id="fotos" class="fotos-wrapper">
+                <h2>Nossos Momentos Juntinhas</h2>
+                <p id="Casa">Estar com você é estar em casa</p>
+                <div class="slideshow">
+                    <img src="assets/images/foto1.jpeg" alt="Foto 1" class="slide active" />
+                    <img src="assets/images/foto2.jpeg" alt="Foto 2" class="slide" />
+                    <img src="assets/images/foto3.jpeg" alt="Foto 3" class="slide" />
+                    <img src="assets/images/foto4.jpeg" alt="Foto 4" class="slide" />
+                    <img src="assets/images/foto5.jpeg" alt="Foto 5" class="slide" />
+                    <img src="assets/images/foto6.jpeg" alt="Foto 6" class="slide" />
+                    <img src="assets/images/foto7.jpeg" alt="Foto 7" class="slide" />
+                    <img src="assets/images/foto8.jpeg" alt="Foto 8" class="slide" />
+                    <img src="assets/images/foto9.jpeg" alt="Foto 9" class="slide" />
+                </div>
+            </section>
+
+            <section id="cartas" class="newspaper-section">
+                <div class="carta-header">
+                    <div class="carta-title-decor">
+                        <span class="decor deco-left">❤</span>
+                        <h1 class="carta-title">Carta para Você</h1>
+                        <span class="decor deco-right">❤</span>
+                    </div>
+                    <p class="carta-subtitle">
+                        Nunca esqueça que te amo!
+                    </p>
+                </div>
+                <div class="envelope-wrapper">
+                    <div class="envelope">
+                        <div class="envelope-top"></div>
+                        <div class="envelope-back"></div>
+                        <div class="letter">
+                            <div class="letter-content">
+                                <h1>Para a Minha Paixão</h1>
+                                <p class='mensagem-romantica'>
+                                    Mor, te protemo te mostrar de todas as formas como eu te amo. Você me faz rir,
+                                    me faz pensar e me faz sentir amada de uma forma que eu nunca senti, Isso é eu
+                                    tentando te mostrar um pequeno pedaço de tudo o que eu sinto, guardado aqui para
+                                    que você possa abrir e reler sempre que quiser.
+                                </p>
+                                <p>
+                                    Você é a minha pessoa, minha paixão e minha casa. Com você eu sou feliz
+                                </p>
+                                <p> Te amo hoje e sempre</p>
+                                <div class="assinatura">
+                                    <p>Com todo meu amor,</p>
+                                    <span>Sua bio</span>
+                                    <div class="florzinha">🌸</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                </div>
+            </section>
+            <section id="musicas" class="musicas-romanticas">
+                <h1>Musicas que me Lembram Você</h1>
+                <p>Tudo que é amor se parece com você</p>
+
+                <div class="playlist-romantica">
+                    <div class="musica">
+                        <h2>“Um Dia Eu Te Levo Comigo – Jorge & Mateus”</h2>
+                        <p>Se existir um destino, eu sei que ele sempre vai me levar até você.</p>
+                        <iframe style="border-radius:12px"
+                            src="https://open.spotify.com/embed/track/1KkyT6184oalN1b5JWJJXY?utm_source=generator"
+                            width="100%" height="80" frameborder="0"
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy"></iframe>
+                    </div>
+
+                    <div class="musica">
+                        <h2>“Amo Você – Jads & Jadson”</h2>
+                        <p>Vou te amar até o fim</p>
+                        <iframe style="border-radius:12px"
+                            src="https://open.spotify.com/embed/track/5QAjkIhom49U5Rh9KcGlOP?utm_source=generator"
+                            width="100%" height="80" frameborder="0"
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy"></iframe>
+                    </div>
+
+                    <div class="musica">
+                        <h2>“We Fell in Love in October – girl in red”</h2>
+                        <p>Foi no outono que meu coração encontrou um lar em você.</p>
+                        <iframe style="border-radius:12px"
+                            src="https://open.spotify.com/embed/track/6IPwKM3fUUzlElbvKw2sKl?utm_source=oembed"
+                            width="100%" height="80" frameborder="0"
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+            </section>
+
+
+    </main>
+    <footer>
+        <div class="footer-container">
+            <span class="heart-icon">💗</span>
+            <p>Feito com amor por <strong>Bio</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
